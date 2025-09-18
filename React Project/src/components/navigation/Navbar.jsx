@@ -8,7 +8,7 @@ const Navbar = ({ cartCount, searchTerm, setSearchTerm, onLogout }) => {
       <SearchBar searchTerm={searchTerm} setSearchTerm={setSearchTerm} />
       <div className="navbar-cart">
         <span>Cart: {cartCount}</span>
-        <button onClick={onLogout} className="logout-button"></button>
+        <button onClick={onLogout} className="logout-button">Logout</button>
       </div>
     </nav>
   );
